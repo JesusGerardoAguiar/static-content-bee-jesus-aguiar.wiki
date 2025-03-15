@@ -17,7 +17,7 @@ A2: a directory will only have one `.md`.
 1. Dynamic navigation based on API response with routes.
 2. Rendering content.
 3. Feature to upload a file and input the directory. 
-Vercel for hosting.
+Netlify for FE for hosting and digitalocean for BE.
 
 ## Implementation: 
 ### Frontend
@@ -33,4 +33,16 @@ Once it fetches the `index.md` that's where the page renderer plays in, that com
 
 The last one is very self explanatory, input field where the user will type `my-new-folder/another-folder/` and the file, it will be API responsibility to generate the full route. 
 
-Delivery: Using vercel to host it, it will have two urls, one for BE another for FE.
+## Post launch Techdebt
+### Robust Query/Mutation architecture
+Usually in React project applications, i like to go with RTKQuery or React query as my prefer solution for Query and mutating data, since they give me out of the box solutions for catching, or state management for UI feedback (loaders, errors, success etc), but since this project basically handles 2 queries and 1 mutation, i prefer just to go with native `fetch` and using useEffect, this is not my prefer solution since useEffects holds a lot of side effects, but since we are not managing complex states, this was a fine solution.
+
+### Delete directory EP
+Right now, user can't delete generated directory, this can be a weird UX behavior, i did honestly thought about it but didn't have enough time to wrap it up.
+
+### ENV Vars
+Do not judge me when you see the hard coded API URL, I KNOW IS UGLY, but, for some reason i was having an issue with `process` being undefined, i tried everything to fix it, but couldn't find the solution.
+
+## Delivery
+- digitalocean set up for API Deployment.
+- Netlify set up for Frontend Deployment. - URL https://static-bee.netlify.app/
