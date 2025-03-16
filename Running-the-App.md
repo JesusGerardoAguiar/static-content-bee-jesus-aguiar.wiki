@@ -19,7 +19,3 @@ Steps 1 and 2 from above were executed previously.
 3. After install, run `npm run start`.
 
 With this, localhost:3000 should run the FE, is BE is running simultaneously, please use another PORT.
-
-# Troubleshoot
-
-I know this is not the best solution, i already provided insights in the techspec, but, you have to change manually the api URL value in the FE, for that, navigate to `src/client/src/utils` and in there, change the value for the localhost, for example `http://localhost:3000`
