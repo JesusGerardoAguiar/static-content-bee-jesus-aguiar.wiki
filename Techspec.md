@@ -40,9 +40,6 @@ Usually in React project applications, i like to go with RTKQuery or React query
 ### Delete directory EP
 Right now, user can't delete generated directory, this can be a weird UX behavior, i did honestly thought about it but didn't have enough time to wrap it up.
 
-### ENV Vars
-Do not judge me when you see the hard coded API URL, I KNOW IS UGLY, but, for some reason i was having an issue with `process` being undefined, i tried everything to fix it, but couldn't find the solution.
-
 ## Delivery
 - digitalocean set up for API Deployment.
 - Netlify set up for Frontend Deployment. - URL https://static-bee.netlify.app/
